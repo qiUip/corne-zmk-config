@@ -5,10 +5,10 @@
 # pass flags to the build command, `snippet` to add a Zephyr snippet, and
 # `artifact-name` to assign a name to distinguish build outputs from each other:
 #
-#board: [ "nice_nano_v2" ]
+#board: [ "nice_nano//zmk" ]
 #shield: [ "corne_left", "corne_right" ]
 include:
-   - board: nice_nano_v2
+   - board: nice_nano//zmk
      shield: corne_left nice_view_adapter nice_view
-   - board: nice_nano_v2
+   - board: nice_nano//zmk
      shield: corne_right nice_view_adapter nice_view
